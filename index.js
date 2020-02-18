@@ -778,3 +778,7 @@ const memoize = (fn) => {
 
 
 const pipe = (...fns) => (value) => fns.reduce((v, fn) => fn(v), value);
+
+
+const queryParams = (params) =>
+  '?' + new URLSearchParams(params).toString();
