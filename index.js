@@ -788,3 +788,10 @@ const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
 
 
 const unique = (arr) => [...new Set(arr)];
+
+
+const range = (start, end, step = 1) => {
+  const result = [];
+  for (let i = start; i < end; i += step) result.push(i);
+  return result;
+};
