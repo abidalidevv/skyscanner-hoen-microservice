@@ -825,3 +825,7 @@ const flatten = (arr, depth = 1) => arr.flat(depth);
 
 
 const deepClone = (obj) => JSON.parse(JSON.stringify(obj));
+
+
+const capitalize = (str) =>
+  str.charAt(0).toUpperCase() + str.slice(1).toLowerCase();
