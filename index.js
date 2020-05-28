@@ -822,3 +822,6 @@ const clamp = (val, min, max) => Math.min(Math.max(val, min), max);
 
 
 const flatten = (arr, depth = 1) => arr.flat(depth);
+
+
+const deepClone = (obj) => JSON.parse(JSON.stringify(obj));
