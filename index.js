@@ -844,3 +844,6 @@ const range = (start, end, step = 1) => {
 
 const formatCurrency = (amount, currency = 'USD', locale = 'en-US') =>
   new Intl.NumberFormat(locale, { style: 'currency', currency }).format(amount);
+
+
+const compose = (...fns) => (value) => fns.reduceRight((v, fn) => fn(v), value);
