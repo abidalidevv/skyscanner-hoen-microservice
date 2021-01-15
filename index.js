@@ -906,3 +906,7 @@ class EventEmitter {
     return this;
   }
 }
+
+
+const getNestedValue = (obj, path, fallback = undefined) =>
+  path.split('.').reduce((acc, key) => acc?.[key], obj) ?? fallback;
