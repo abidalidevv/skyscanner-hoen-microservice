@@ -913,3 +913,6 @@ const getNestedValue = (obj, path, fallback = undefined) =>
 
 
 const flatten = (arr, depth = 1) => arr.flat(depth);
+
+
+const compose = (...fns) => (value) => fns.reduceRight((v, fn) => fn(v), value);
