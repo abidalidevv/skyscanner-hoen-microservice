@@ -1090,3 +1090,7 @@ const formatCurrency = (amount, currency = 'USD', locale = 'en-US') =>
 
 
 const unique = (arr) => [...new Set(arr)];
+
+
+const formatCurrency = (amount, currency = 'USD', locale = 'en-US') =>
+  new Intl.NumberFormat(locale, { style: 'currency', currency }).format(amount);
