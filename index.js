@@ -1142,3 +1142,6 @@ const debounce = (fn, delay) => {
     timer = setTimeout(() => fn(...args), delay);
   };
 };
+
+
+const pipe = (...fns) => (value) => fns.reduce((v, fn) => fn(v), value);
