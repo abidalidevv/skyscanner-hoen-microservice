@@ -1149,3 +1149,7 @@ const pipe = (...fns) => (value) => fns.reduce((v, fn) => fn(v), value);
 
 const scrollToTop = (smooth = true) =>
   window.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'auto' });
+
+
+const capitalize = (str) =>
+  str.charAt(0).toUpperCase() + str.slice(1).toLowerCase();
