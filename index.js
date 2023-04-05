@@ -1202,3 +1202,6 @@ const parseQueryString = (search = window.location.search) =>
 
 const queryParams = (params) =>
   '?' + new URLSearchParams(params).toString();
+
+
+const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
