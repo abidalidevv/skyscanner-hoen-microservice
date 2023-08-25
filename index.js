@@ -1251,3 +1251,6 @@ const formatDate = (date, locale = 'en-US', options = {}) =>
 
 const isValidEmail = (email) =>
   /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+
+const unique = (arr) => [...new Set(arr)];
