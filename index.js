@@ -1396,3 +1396,7 @@ const debounce = (fn, delay) => {
 
 
 const flatten = (arr, depth = 1) => arr.flat(depth);
+
+
+const formatCurrency = (amount, currency = 'USD', locale = 'en-US') =>
+  new Intl.NumberFormat(locale, { style: 'currency', currency }).format(amount);
