@@ -1535,3 +1535,7 @@ const formatCurrency = (amount, currency = 'USD', locale = 'en-US') =>
 
 const omit = (obj, keys) =>
   Object.fromEntries(Object.entries(obj).filter(([k]) => !keys.includes(k)));
+
+
+const parseQueryString = (search = window.location.search) =>
+  Object.fromEntries(new URLSearchParams(search));
